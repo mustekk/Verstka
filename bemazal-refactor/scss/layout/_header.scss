@@ -1,0 +1,210 @@
+// ================================
+// Header & Navigation
+// ================================
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: $shadow-sm;
+  z-index: $z-index-header;
+  transition: all $transition-base;
+
+  &--scrolled {
+    box-shadow: $shadow-md;
+  }
+
+  &__container {
+    max-width: $container-max-width;
+    margin: 0 auto;
+    padding: $spacing-sm $container-padding;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__logo {
+    height: 50px;
+    width: auto;
+
+    img {
+      height: 100%;
+      width: auto;
+    }
+  }
+
+  &__nav {
+    display: flex;
+    gap: $spacing-md;
+    align-items: center;
+
+    @media (max-width: $breakpoint-tablet) {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 280px;
+      height: 100vh;
+      background: $color-bg;
+      flex-direction: column;
+      padding: $spacing-xxl $spacing-lg;
+      box-shadow: $shadow-lg;
+      transition: right $transition-base;
+      gap: $spacing-sm;
+      overflow-y: auto;
+      z-index: 999;
+
+      &.active {
+        right: 0;
+      }
+    }
+  }
+
+  &__menu {
+    display: flex;
+    gap: $spacing-md;
+    align-items: center;
+
+    @media (max-width: $breakpoint-tablet) {
+      flex-direction: column;
+      width: 100%;
+      gap: 0;
+    }
+  }
+
+  &__item {
+    position: relative;
+
+    @media (max-width: $breakpoint-tablet) {
+      width: 100%;
+      border-bottom: 1px solid $color-border;
+    }
+  }
+
+  &__link {
+    display: block;
+    padding: $spacing-xs $spacing-sm;
+    font-weight: $font-weight-medium;
+    transition: color $transition-base;
+
+    &:hover {
+      color: $color-secondary;
+    }
+
+    @media (max-width: $breakpoint-tablet) {
+      padding: $spacing-sm;
+      width: 100%;
+    }
+  }
+
+  &__submenu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: $color-bg;
+    box-shadow: $shadow-md;
+    border-radius: $radius-md;
+    min-width: 220px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all $transition-base;
+    padding: $spacing-xs 0;
+
+    @media (max-width: $breakpoint-tablet) {
+      position: static;
+      box-shadow: none;
+      border-radius: 0;
+      transform: none;
+      opacity: 1;
+      visibility: visible;
+      background: $color-bg-light;
+      margin-top: $spacing-xs;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height $transition-base;
+    }
+
+    .header__item:hover & {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+
+      @media (min-width: $breakpoint-tablet + 1) {
+        display: block;
+      }
+    }
+
+    @media (max-width: $breakpoint-tablet) {
+      .header__item.active & {
+        max-height: 500px;
+      }
+    }
+  }
+
+  &__submenu-link {
+    display: block;
+    padding: $spacing-xs $spacing-md;
+    font-size: $font-size-small;
+    transition: background $transition-base;
+
+    &:hover {
+      background: $color-bg-light;
+    }
+  }
+
+  &__toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    width: 30px;
+    height: 24px;
+    cursor: pointer;
+
+    @media (max-width: $breakpoint-tablet) {
+      display: flex;
+    }
+
+    span {
+      display: block;
+      width: 100%;
+      height: 3px;
+      background: $color-text;
+      border-radius: 2px;
+      transition: all $transition-base;
+    }
+
+    &.active {
+      span:nth-child(1) {
+        transform: rotate(45deg) translateY(12px);
+      }
+
+      span:nth-child(2) {
+        opacity: 0;
+      }
+
+      span:nth-child(3) {
+        transform: rotate(-45deg) translateY(-12px);
+      }
+    }
+  }
+
+  &__overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 998;
+
+    @media (max-width: $breakpoint-tablet) {
+      &.active {
+        display: block;
+      }
+    }
+  }
+}

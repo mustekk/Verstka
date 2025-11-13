@@ -1,0 +1,96 @@
+// ================================
+// Categories Section
+// ================================
+
+.categories {
+  padding: $spacing-xxl 0;
+
+  &__container {
+    max-width: $container-max-width;
+    margin: 0 auto;
+    padding: 0 $container-padding;
+  }
+
+  &__header {
+    text-align: center;
+    margin-bottom: $spacing-xxl;
+  }
+
+  &__title {
+    font-size: $font-size-h2;
+    margin-bottom: $spacing-md;
+    color: $color-primary;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: $spacing-lg;
+
+    @media (max-width: $breakpoint-mobile) {
+      grid-template-columns: 1fr;
+      gap: $spacing-md;
+    }
+  }
+
+  &__card {
+    position: relative;
+    border-radius: $radius-lg;
+    overflow: hidden;
+    box-shadow: $shadow-md;
+    transition: all $transition-base;
+    cursor: pointer;
+    aspect-ratio: 4 / 3;
+
+    &:hover {
+      transform: translateY(-8px);
+      box-shadow: $shadow-lg;
+
+      .categories__overlay {
+        opacity: 1;
+      }
+
+      .categories__image img {
+        transform: scale(1.1);
+      }
+    }
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform $transition-slow;
+    }
+  }
+
+  &__overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.8),
+      rgba(0, 0, 0, 0.3)
+    );
+    display: flex;
+    align-items: flex-end;
+    padding: $spacing-lg;
+    opacity: 0.9;
+    transition: opacity $transition-base;
+  }
+
+  &__card-title {
+    color: #fff;
+    font-size: $font-size-h4;
+    font-weight: $font-weight-bold;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  }
+}

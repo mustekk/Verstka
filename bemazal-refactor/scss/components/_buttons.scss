@@ -1,0 +1,49 @@
+// ================================
+// Buttons
+// ================================
+
+.btn {
+  display: inline-block;
+  padding: $spacing-sm $spacing-lg;
+  border-radius: $radius-md;
+  font-weight: $font-weight-medium;
+  text-align: center;
+  cursor: pointer;
+  transition: all $transition-base;
+  border: 2px solid transparent;
+  font-size: $font-size-base;
+
+  &--primary {
+    background: $color-secondary;
+    color: #fff;
+    border-color: $color-secondary;
+
+    &:hover {
+      background: darken($color-secondary, 10%);
+      border-color: darken($color-secondary, 10%);
+      transform: translateY(-2px);
+      box-shadow: $shadow-md;
+    }
+  }
+
+  &--outline {
+    background: transparent;
+    color: #fff;
+    border-color: #fff;
+
+    &:hover {
+      background: #fff;
+      color: $color-primary;
+    }
+  }
+
+  &--large {
+    padding: $spacing-md $spacing-xl;
+    font-size: $font-size-large;
+  }
+
+  &--small {
+    padding: $spacing-xs $spacing-md;
+    font-size: $font-size-small;
+  }
+}

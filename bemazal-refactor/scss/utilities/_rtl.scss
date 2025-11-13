@@ -1,0 +1,83 @@
+// ================================
+// RTL Utilities
+// ================================
+
+// RTL Mixins
+@mixin rtl-margin($top, $end, $bottom, $start) {
+  margin: $top $end $bottom $start;
+
+  [dir="rtl"] & {
+    margin: $top $start $bottom $end;
+  }
+}
+
+@mixin rtl-padding($top, $end, $bottom, $start) {
+  padding: $top $end $bottom $start;
+
+  [dir="rtl"] & {
+    padding: $top $start $bottom $end;
+  }
+}
+
+@mixin rtl-float($direction) {
+  @if $direction == left {
+    float: right;
+  } @else {
+    float: left;
+  }
+}
+
+@mixin rtl-text-align($align) {
+  @if $align == left {
+    text-align: right;
+  } @else if $align == right {
+    text-align: left;
+  } @else {
+    text-align: $align;
+  }
+}
+
+@mixin rtl-transform-flip-x() {
+  transform: scaleX(-1);
+}
+
+// RTL Utility Classes
+.text-start {
+  text-align: right;
+}
+
+.text-end {
+  text-align: left;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.float-start {
+  float: right;
+}
+
+.float-end {
+  float: left;
+}
+
+.me-1 { margin-left: $spacing-xs; }
+.me-2 { margin-left: $spacing-sm; }
+.me-3 { margin-left: $spacing-md; }
+.me-4 { margin-left: $spacing-lg; }
+
+.ms-1 { margin-right: $spacing-xs; }
+.ms-2 { margin-right: $spacing-sm; }
+.ms-3 { margin-right: $spacing-md; }
+.ms-4 { margin-right: $spacing-lg; }
+
+.pe-1 { padding-left: $spacing-xs; }
+.pe-2 { padding-left: $spacing-sm; }
+.pe-3 { padding-left: $spacing-md; }
+.pe-4 { padding-left: $spacing-lg; }
+
+.ps-1 { padding-right: $spacing-xs; }
+.ps-2 { padding-right: $spacing-sm; }
+.ps-3 { padding-right: $spacing-md; }
+.ps-4 { padding-right: $spacing-lg; }

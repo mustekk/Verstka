@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>המרכז לצילום אומנותי - צילום אירועים מזווית אחרת</title>
+    <meta name="description" content="צילום אירועים פרטיים ועסקיים, קטנים וגדולים, עריכה והרבה יצירתיות במקום אחד">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&family=Assistant:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- Fancybox CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header__container">
+            <a href="index.html" class="header__logo">
+                <img src="https://image.jimcdn.com/app/cms/image/transf/dimension=620x10000:format=png/path/sa4feb62c23158fd3/image/i53749dd31590f779/version/1688995665/image.png" alt="המרכז לצילום אומנותי">
+            </a>
+
+            <nav class="header__nav" id="nav">
+                <ul class="header__menu">
+                    <li class="header__item">
+                        <a href="index.html" class="header__link">עמוד ראשי</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="#" class="header__link">צילום אירועים</a>
+                        <ul class="header__submenu">
+                            <li><a href="brit-mila.html" class="header__submenu-link">צילום ברית מילה</a></li>
+                            <li><a href="bar-mitzvah.html" class="header__submenu-link">צילום בר מצווה</a></li>
+                            <li><a href="bat-mitzvah.html" class="header__submenu-link">צילום בת מצווה</a></li>
+                            <li><a href="wedding.html" class="header__submenu-link">צילום חתונה קטנה</a></li>
+                            <li><a href="small-events.html" class="header__submenu-link">צילום אירועים קטנים</a></li>
+                            <li><a href="birthday.html" class="header__submenu-link">צילום יום הולדת</a></li>
+                            <li><a href="family.html" class="header__submenu-link">צילומי משפחה</a></li>
+                        </ul>
+                    </li>
+                    <li class="header__item">
+                        <a href="productions.html" class="header__link">הפקות</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="image-portrait.html" class="header__link">צילום תדמית/פורטרטים</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="blog.html" class="header__link">בלוג</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="about.html" class="header__link">אודות</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <button class="header__toggle" id="menuToggle" aria-label="תפריט">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="header__overlay" id="menuOverlay"></div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero__background">
+                <img src="https://image.jimcdn.com/app/cms/image/transf/none/path/sa4feb62c23158fd3/backgroundarea/i7f3a470364f11c90/version/1643633091/image.jpg" alt="צילום אירועים">
+            </div>
+            <div class="hero__content">
+                <h1 class="hero__title">המרכז לצילום אומנותי - צילום אירועים מזווית אחרת</h1>
+                <p class="hero__subtitle">צילום אירועים פרטיים ועסקיים, קטנים וגדולים, עריכה והרבה יצירתיות במקום אחד</p>
+                <div class="hero__cta">
+                    <a href="#contact" class="btn btn--primary btn--large">צור קשר</a>
+                    <a href="#categories" class="btn btn--outline btn--large">הצג גלריות</a>
+                </div>
+            </div>
+            <div class="hero__scroll">
+                <i class="fas fa-chevron-down fa-2x"></i>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="services">
+            <div class="services__container">
+                <div class="services__header">
+                    <h2 class="services__title">צילום אירועים בסגנון אומנותי</h2>
+                    <p class="services__subtitle">שירותי צילום מקצועיים עם תשומת לב מיוחדת לפרטים</p>
+                </div>
+                <div class="services__grid">
+                    <div class="services__card">
+                        <div class="services__icon">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <h3 class="services__card-title">צילום סטילס</h3>
+                        <p class="services__card-text">צילום מקצועי באיכות גבוהה עם ציוד מתקדם ועין אומנותית</p>
+                    </div>
+                    <div class="services__card">
+                        <div class="services__icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h3 class="services__card-title">צילום וידאו</h3>
+                        <p class="services__card-text">הפקת סרטונים קולנועיים שישמרו את הרגעים המיוחדים שלכם</p>
+                    </div>
+                    <div class="services__card">
+                        <div class="services__icon">
+                            <i class="fas fa-magnet"></i>
+                        </div>
+                        <h3 class="services__card-title">צילום מגנטים</h3>
+                        <p class="services__card-text">מגנטים מעוצבים ומודפסים באיכות פרימיום</p>
+                    </div>
+                    <div class="services__card">
+                        <div class="services__icon">
+                            <i class="fas fa-edit"></i>
+                        </div>
+                        <h3 class="services__card-title">שירותי עריכה</h3>
+                        <p class="services__card-text">עריכה מקצועית ורטוש לתמונות ולסרטונים</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories" id="categories">
+            <div class="categories__container">
+                <div class="categories__header">
+                    <h2 class="categories__title">תיקי עבודות</h2>
+                </div>
+                <div class="categories__grid">
+                    <a href="brit-mila.html" class="categories__card">
+                        <div class="categories__image">
+                            <img src="https://u.jimcdn.com/cms/o/sa4feb62c23158fd3/userlayout/img/צילום-ברית.jpg?t=1676286869" alt="צילום ברית מילה">
+                        </div>
+                        <div class="categories__overlay">
+                            <h3 class="categories__card-title">צילום ברית מילה</h3>
+                        </div>
+                    </a>
+
+                    <a href="bar-mitzvah.html" class="categories__card">
+                        <div class="categories__image">
+                            <img src="https://u.jimcdn.com/cms/o/sa4feb62c23158fd3/userlayout/img/צילום-בר-מצווה.jpg?t=1676287665" alt="צילום בר מצווה">
+                        </div>
+                        <div class="categories__overlay">
+                            <h3 class="categories__card-title">צילום בר מצווה</h3>
+                        </div>
+                    </a>
+
+                    <a href="bat-mitzvah.html" class="categories__card">
+                        <div class="categories__image">
+                            <img src="https://u.jimcdn.com/cms/o/sa4feb62c23158fd3/userlayout/img/כלת-בת-מצווה.jpg?t=1674158476" alt="צילום בת מצווה">
+                        </div>
+                        <div class="categories__overlay">
+                            <h3 class="categories__card-title">צילום בת מצווה</h3>
+                        </div>
+                    </a>
+
+                    <a href="wedding.html" class="categories__card">
+                        <div class="categories__image">
+                            <img src="https://u.jimcdn.com/cms/o/sa4feb62c23158fd3/userlayout/img/צילום-חתונה.jpg?t=1676289366" alt="צילום חתונה">
+                        </div>
+                        <div class="categories__overlay">
+                            <h3 class="categories__card-title">צילום החתונה</h3>
+                        </div>
+                    </a>
+
+                    <a href="small-events.html" class="categories__card">
+                        <div class="categories__image">
+                            <img src="https://u.jimcdn.com/cms/o/sa4feb62c23158fd3/userlayout/img/צילום-אירועים-קטנים.jpg?t=1676290088" alt="צילום אירועים קטנים">
+                        </div>
+                        <div class="categories__overlay">
+                            <h3 class="categories__card-title">צילום אירועים קטנים</h3>
+                        </div>
+                    </a>
+
+                    <a href="business.html" class="categories__card">
+                        <div class="categories__image">
+                            <img src="https://u.jimcdn.com/cms/o/sa4feb62c23158fd3/userlayout/img/צילום-לעסקים.jpg?t=1676291108" alt="צילום לעסקים">
+                        </div>
+                        <div class="categories__overlay">
+                            <h3 class="categories__card-title">צילום לעסקים</h3>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="services" id="contact" style="background: #fff;">
+            <div class="services__container">
+                <div class="services__header">
+                    <h2 class="services__title">צור קשר</h2>
+                    <p class="services__subtitle">נשמח לענות על כל שאלה ולעזור לכם ליצור את האירוע המושלם</p>
+                </div>
+                <div class="services__grid">
+                    <div class="services__card">
+                        <div class="services__icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3 class="services__card-title">טלפון</h3>
+                        <p class="services__card-text">
+                            <a href="tel:+46432582-02">(+46) 432‑582-02</a><br>
+                            <a href="tel:058-5455500">058-5455500</a>
+                        </p>
+                    </div>
+                    <div class="services__card">
+                        <div class="services__icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3 class="services__card-title">אימייל</h3>
+                        <p class="services__card-text">
+                            <a href="mailto:office@mail.se">office@mail.se</a><br>
+                            <a href="mailto:sda.canon@gmail.com">sda.canon@gmail.com</a>
+                        </p>
+                    </div>
+                    <div class="services__card">
+                        <div class="services__icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h3 class="services__card-title">WhatsApp</h3>
+                        <p class="services__card-text">
+                            <a href="https://wa.me/0585455500" target="_blank" rel="noopener">שלח הודעה בוואטסאפ</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <h3>המרכז לצילום אומנותי</h3>
+                    <p>צילום אירועים פרטיים ועסקיים מזווית אחרת. צוות מקצועי עם ניסיון רב בתחום הצילום האומנותי.</p>
+                    <div class="footer__social">
+                        <a href="https://www.facebook.com/ARTPHOTOGRAPHY.CENTER" target="_blank" rel="noopener" class="footer__social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/stas_muzikov/" target="_blank" rel="noopener" class="footer__social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.youtube.com/@stasmuzikov" target="_blank" rel="noopener" class="footer__social-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer__section">
+                    <h3>שירותים</h3>
+                    <p><a href="brit-mila.html">צילום ברית מילה</a></p>
+                    <p><a href="bar-mitzvah.html">צילום בר מצווה</a></p>
+                    <p><a href="bat-mitzvah.html">צילום בת מצווה</a></p>
+                    <p><a href="wedding.html">צילום חתונה</a></p>
+                    <p><a href="family.html">צילומי משפחה</a></p>
+                </div>
+
+                <div class="footer__section">
+                    <h3>יצירת קשר</h3>
+                    <div class="footer__contact">
+                        <div class="footer__contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span><a href="tel:+46432582-02">(+46) 432‑582-02</a></span>
+                        </div>
+                        <div class="footer__contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span><a href="tel:058-5455500">058-5455500</a></span>
+                        </div>
+                        <div class="footer__contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span><a href="mailto:office@mail.se">office@mail.se</a></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer__section">
+                    <h3>צלמים</h3>
+                    <p>סטאס מוזיקוב</p>
+                    <p>ארפינה אוהנסיאן</p>
+                    <br>
+                    <p><strong>אזורי שירות:</strong></p>
+                    <p>תל אביב, ירושלים, חיפה, באר שבע ועוד 20+ ערים בישראל</p>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2013-2025 המרכז לצילום אומנותי. כל הזכויות שמורות.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Fancybox JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+
+    <!-- Masonry JS -->
+    <script src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.min.js"></script>
+
+    <!-- Main JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>

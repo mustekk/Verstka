@@ -1,0 +1,17 @@
+{
+  "name": "bemazal-refactor",
+  "version": "1.0.0",
+  "description": "Modern refactor of bemazal.com photography website with RTL support",
+  "main": "index.html",
+  "scripts": {
+    "build:css": "sass scss/main.scss css/main.css --style=compressed",
+    "watch:css": "sass scss/main.scss css/main.css --watch",
+    "dev": "sass scss/main.scss css/main.css --watch"
+  },
+  "keywords": ["photography", "rtl", "hebrew", "responsive", "scss"],
+  "author": "Bemazal Photography Center",
+  "license": "ISC",
+  "devDependencies": {
+    "sass": "^1.94.0"
+  }
+}

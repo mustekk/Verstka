@@ -1,0 +1,97 @@
+// ================================
+// Footer
+// ================================
+
+.footer {
+  background: $color-bg-dark;
+  color: #fff;
+  padding: $spacing-xxl 0 $spacing-lg;
+
+  &__container {
+    max-width: $container-max-width;
+    margin: 0 auto;
+    padding: 0 $container-padding;
+  }
+
+  &__content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: $spacing-xl;
+    margin-bottom: $spacing-xl;
+
+    @media (max-width: $breakpoint-mobile) {
+      grid-template-columns: 1fr;
+      gap: $spacing-lg;
+    }
+  }
+
+  &__section {
+    h3 {
+      font-size: $font-size-h5;
+      margin-bottom: $spacing-md;
+      color: #fff;
+    }
+
+    p, a {
+      color: rgba(255, 255, 255, 0.8);
+      font-size: $font-size-small;
+      line-height: 1.8;
+    }
+
+    a:hover {
+      color: #fff;
+    }
+  }
+
+  &__contact {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-sm;
+
+    &-item {
+      display: flex;
+      align-items: center;
+      gap: $spacing-xs;
+      direction: ltr;
+      text-align: left;
+
+      i {
+        color: $color-secondary;
+      }
+    }
+  }
+
+  &__social {
+    display: flex;
+    gap: $spacing-sm;
+    margin-top: $spacing-md;
+
+    &-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: $radius-full;
+      transition: all $transition-base;
+
+      &:hover {
+        background: $color-secondary;
+        transform: translateY(-3px);
+      }
+
+      i {
+        font-size: $font-size-large;
+      }
+    }
+  }
+
+  &__bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: $spacing-lg;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: $font-size-small;
+  }
+}
